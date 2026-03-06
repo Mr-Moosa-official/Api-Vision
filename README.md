@@ -10,7 +10,7 @@ Visualize real-time and historical API traffic
 
 Monitor performance metrics like latency and error rates
 
-Inspect detailed request logs with powerful filters
+Inspect detailed  request logs with powerful filters
 
 Configure API routes and policies from a single dashboard
 
